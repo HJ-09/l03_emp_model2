@@ -3,15 +3,15 @@ package com.smu.l03_emp_model2.model;
 import java.sql.Date;
 
 public class EmpDto {
-    private int empno;
-    private String ename;
+    private int empno; //pk
+    private String ename; //not Null
     private String job;
     private Integer mgr; //fk Emp.empno
     private java.sql.Date hiredate;
     private Double sal;
     private Double comm;
     private Integer deptno; //fk Dept.deptno
-
+    //생성자 필드초기화, 캡슐화 setter, builder ⇒ set을 쓰기 위한 3가지 방법
 
     @Override
     public String toString() {

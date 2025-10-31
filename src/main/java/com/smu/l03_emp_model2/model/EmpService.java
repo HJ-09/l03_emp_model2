@@ -10,6 +10,6 @@ public interface EmpService {
     EmpDto readById(int empno) throws Exception; //select By id
     boolean register(EmpDto emp) throws Exception; //등록 //insert, selectById, selectDeptById ⇒ Dao
     boolean modify(EmpDto emp) throws Exception; //수정 //update, selectById, selectDeptById ⇒ Dao
-    boolean remove(int empno) throws Exception; //삭제 //delete, updateMgrNullBtMgr
+    boolean remove(int empno) throws Exception; //삭제 //delete, updateMgrNullByMgr
 
 }
